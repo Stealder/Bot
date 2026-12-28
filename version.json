@@ -1,10 +1,10 @@
 {
     "app_name":  "BypassCapV3",
-    "version":  "3.6.3",
-    "sha256":  "5f89c7c5ea18ca71cab0e3835def59554afbe6c13472cf2fcf258576e5d139cc",
-    "size":  40853496,
-    "download_url":  "https://raw.githubusercontent.com/Stealder/Bot/v3.6.3/BypassCapV3.exe",
+    "version":  "3.7.0",
+    "sha256":  "fd6cfe3e08437a7846750382ea43098e50e6f3ee6c6fa05433a5ff1dd1600983",
+    "size":  40887523,
+    "download_url":  "https://raw.githubusercontent.com/Stealder/Bot/v3.7.0/BypassCapV3.exe",
     "fallback_url":  "https://raw.githubusercontent.com/Stealder/Bot/main/BypassCapV3.exe",
-    "changelog":  "v3.6.3: Fix SSL CERTIFICATE_VERIFY_FAILED on Windows Server VPS during GitHub auto-update and TLS proxy relay by loading bundled certifi CA roots",
-    "published_at":  "2026-12-28T14:27:31Z"
+    "changelog":  "v3.7.0: Multi-coin \u0026 payment gateways (Crypto/VietQR/MoMo/Binance Pay/PayPal + 1-click approve), Job channel Support button, Customer Support Tickets with Ping Admin, /add-fund slash command, and full Web Dashboard performance optimization",
+    "published_at":  "2026-12-28T15:59:09Z"
 }
