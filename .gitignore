@@ -1,4 +1,4 @@
-﻿data/*.db
+data/*.db
 data/*.db-*
 data/backups/
 data/staging/

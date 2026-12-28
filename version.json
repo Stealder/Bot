@@ -1,10 +1,10 @@
-﻿{
+{
     "app_name":  "BypassCapV3",
     "version":  "3.5.0",
-    "sha256":  "090fb31253e3c070c2fe7fb8421eb52266859b54351343a35679beb01b4d4fa9",
-    "size":  40821086,
+    "sha256":  "625b12b0362a93d29ec43ad932dbad415273f734c49c7bde82244aac302278a8",
+    "size":  40821101,
     "download_url":  "https://raw.githubusercontent.com/Stealder/Bot/main/BypassCapV3.exe",
     "fallback_url":  "https://github.com/Stealder/Bot/releases/download/v3.5.0/BypassCapV3.exe",
     "changelog":  "v3.5.0: Portable VPS EXE, AutoShop charts, /profile/userid, VI/EN dual currency, GitHub Auto-Update + SHA-256",
-    "published_at":  "2026-12-28T02:42:41Z"
+    "published_at":  "2026-12-28T02:45:15Z"
 }
