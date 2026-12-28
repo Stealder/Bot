@@ -1,10 +1,10 @@
 {
     "app_name":  "BypassCapV3",
-    "version":  "3.6.0",
-    "sha256":  "dd7f59a488ca56fd5c27ce38f2ada4a52e8a1556b8924722d9ce59fb50a23fc0",
-    "size":  40839287,
-    "download_url":  "https://raw.githubusercontent.com/Stealder/Bot/main/BypassCapV3.exe",
-    "fallback_url":  "https://github.com/Stealder/Bot/releases/download/v3.6.0/BypassCapV3.exe",
-    "changelog":  "v3.6.0: Full Binance Spot Wallet, Auto Swap -\u003e USDT (Convert API + 1% slippage guard), RSA-2048 Keygen, Auto-fetch Deposit Address",
-    "published_at":  "2026-12-28T03:13:52Z"
+    "version":  "3.6.1",
+    "sha256":  "1b3ad329d958b001e39a435f5f6838a930b8658ca963033a073a9fd4c3fd1773",
+    "size":  40842207,
+    "download_url":  "https://raw.githubusercontent.com/Stealder/Bot/v3.6.1/BypassCapV3.exe",
+    "fallback_url":  "https://raw.githubusercontent.com/Stealder/Bot/main/BypassCapV3.exe",
+    "changelog":  "v3.6.1: Fix Windows hot-swap EXE auto-updater (remove detached tasklist|find hang, clean PyInstaller 6.11 env on restart, immediate startup check + console progress, immutable tag download URL)",
+    "published_at":  "2026-12-28T13:13:59Z"
 }
