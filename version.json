@@ -1,10 +1,10 @@
 {
     "app_name":  "BypassCapV3",
-    "version":  "3.5.0",
-    "sha256":  "625b12b0362a93d29ec43ad932dbad415273f734c49c7bde82244aac302278a8",
-    "size":  40821101,
+    "version":  "3.6.0",
+    "sha256":  "dd7f59a488ca56fd5c27ce38f2ada4a52e8a1556b8924722d9ce59fb50a23fc0",
+    "size":  40839287,
     "download_url":  "https://raw.githubusercontent.com/Stealder/Bot/main/BypassCapV3.exe",
-    "fallback_url":  "https://github.com/Stealder/Bot/releases/download/v3.5.0/BypassCapV3.exe",
-    "changelog":  "v3.5.0: Portable VPS EXE, AutoShop charts, /profile/userid, VI/EN dual currency, GitHub Auto-Update + SHA-256",
-    "published_at":  "2026-12-28T02:45:15Z"
+    "fallback_url":  "https://github.com/Stealder/Bot/releases/download/v3.6.0/BypassCapV3.exe",
+    "changelog":  "v3.6.0: Full Binance Spot Wallet, Auto Swap -\u003e USDT (Convert API + 1% slippage guard), RSA-2048 Keygen, Auto-fetch Deposit Address",
+    "published_at":  "2026-12-28T03:13:52Z"
 }

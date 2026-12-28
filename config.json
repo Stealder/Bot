@@ -125,6 +125,7 @@
     "binance_api_key": "",
     "binance_secret": "",
     "binance_auth_type": "",
+    "binance_auto_swap": false,
     "binance_last_synced_ms": 0,
     "place_id_presets": [
         {
