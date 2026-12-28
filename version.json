@@ -1,10 +1,10 @@
 {
     "app_name":  "BypassCapV3",
-    "version":  "3.6.1",
-    "sha256":  "1b3ad329d958b001e39a435f5f6838a930b8658ca963033a073a9fd4c3fd1773",
-    "size":  40842207,
-    "download_url":  "https://raw.githubusercontent.com/Stealder/Bot/v3.6.1/BypassCapV3.exe",
+    "version":  "3.6.2",
+    "sha256":  "3ad0815b35e99b73828690e3779357928860b62b215b8e8a321154e80e2c4efb",
+    "size":  40852829,
+    "download_url":  "https://raw.githubusercontent.com/Stealder/Bot/v3.6.2/BypassCapV3.exe",
     "fallback_url":  "https://raw.githubusercontent.com/Stealder/Bot/main/BypassCapV3.exe",
-    "changelog":  "v3.6.1: Fix Windows hot-swap EXE auto-updater (remove detached tasklist|find hang, clean PyInstaller 6.11 env on restart, immediate startup check + console progress, immutable tag download URL)",
-    "published_at":  "2026-12-28T13:13:59Z"
+    "changelog":  "v3.6.2: Fix Binance -1021 via auto UTC clock sync \u0026 retry, upgrade Check service to Captcha/Facelock/V1/V2/Dead with 6 categorized .txt outputs, fix Discord 10m auto-delete timestamp under drifted VPS clocks",
+    "published_at":  "2026-12-28T13:54:03Z"
 }
