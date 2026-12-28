@@ -89,7 +89,7 @@
     "discord_admin_role_ids": [],
     "discord_delivery_mode": "thread_and_dm",
     "discord_banner_title": "BYPASS CAP V3.0",
-    "discord_panel_lang": "vi",
+    "discord_panel_lang": "en",
     "discord_announcement": "",
     "discord_max_accounts_per_job": 500,
     "max_concurrent_jobs": 8,
