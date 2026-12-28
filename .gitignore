@@ -1,0 +1,14 @@
+﻿data/*.db
+data/*.db-*
+data/backups/
+data/staging/
+data/version_state.json
+data/_apply_update.bat
+stats_store.json
+accounts.txt
+proxies_dead.txt
+output/*
+!output/.gitkeep
+!data/.gitkeep
+*.bak
+*.log
