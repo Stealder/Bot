@@ -1,7 +1,7 @@
 # Bypass CapV3 (Portable Windows VPS)
 
-Phiên bản hiện tại: **v3.6.2**  
-SHA-256 (BypassCapV3.exe): `3ad0815b35e99b73828690e3779357928860b62b215b8e8a321154e80e2c4efb`
+Phiên bản hiện tại: **v3.6.3**  
+SHA-256 (BypassCapV3.exe): `5f89c7c5ea18ca71cab0e3835def59554afbe6c13472cf2fcf258576e5d139cc`
 
 ## Cài đặt nhanh trên VPS (1 phút)
 
