@@ -1,10 +1,10 @@
 {
     "app_name":  "BypassCapV3",
-    "version":  "3.7.1",
-    "sha256":  "8111077bf1f59f6ae44cf33d2263988341e639910a7c1ca8b3c6ac35fd2f7a72",
-    "size":  40878534,
-    "download_url":  "https://raw.githubusercontent.com/Stealder/Bot/v3.7.1/BypassCapV3.exe",
+    "version":  "3.7.2",
+    "sha256":  "d268154aa54310866c77c95e5fdab3c954dc23566d195156a807b1d80d91590d",
+    "size":  40882329,
+    "download_url":  "https://raw.githubusercontent.com/Stealder/Bot/v3.7.2/BypassCapV3.exe",
     "fallback_url":  "https://raw.githubusercontent.com/Stealder/Bot/main/BypassCapV3.exe",
-    "changelog":  "v3.7.1: 100% English Discord UI \u0026 jobs, clean Support Ticket modal, Crypto-only manual gateway input on Vietnamese Web Admin",
-    "published_at":  "2026-12-28T16:19:18Z"
+    "changelog":  "v3.7.2: Deep Auto-Topup fixes (UTC sync, Binance internal transfers, 6h grace window, orphan reconcile, schema v4 partial index, persistent Discord invoice buttons) + clean build script",
+    "published_at":  "2026-12-29T12:20:28Z"
 }
