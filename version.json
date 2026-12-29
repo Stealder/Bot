@@ -1,10 +1,10 @@
 {
     "app_name":  "BypassCapV3",
-    "version":  "3.7.2",
-    "sha256":  "d268154aa54310866c77c95e5fdab3c954dc23566d195156a807b1d80d91590d",
-    "size":  40882329,
-    "download_url":  "https://raw.githubusercontent.com/Stealder/Bot/v3.7.2/BypassCapV3.exe",
+    "version":  "3.7.3",
+    "sha256":  "143557ef5289f7275d205a09da66e39bc2a952edc89b5b96d07a09ce57060464",
+    "size":  40887201,
+    "download_url":  "https://raw.githubusercontent.com/Stealder/Bot/v3.7.3/BypassCapV3.exe",
     "fallback_url":  "https://raw.githubusercontent.com/Stealder/Bot/main/BypassCapV3.exe",
-    "changelog":  "v3.7.2: Deep Auto-Topup fixes (UTC sync, Binance internal transfers, 6h grace window, orphan reconcile, schema v4 partial index, persistent Discord invoice buttons) + clean build script",
-    "published_at":  "2026-12-29T12:20:28Z"
+    "changelog":  "v3.7.3: Add 5-step read-only Test Binance API diagnostic button \u0026 endpoint (/api/billing/binance/test)",
+    "published_at":  "2026-12-29T12:48:46Z"
 }
