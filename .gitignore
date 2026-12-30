@@ -4,7 +4,9 @@ data/backups/
 data/staging/
 data/bin/
 data/wg_runtime/
+data/wg_custom/
 data/surfshark_clusters.json
+data/nordvpn_servers.json
 data/version_state.json
 data/_apply_update.bat
 stats_store.json

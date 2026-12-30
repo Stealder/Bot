@@ -10,6 +10,8 @@
     "surfshark_wg_countries": "",
     "surfshark_wg_auto_start": false,
     "surfshark_wg_write_proxies_file": true,
+    "premium_vpn_provider": "surfshark",
+    "nordvpn_service_creds": [],
     "chrome_path": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
     "threads": 8,
     "max_threads_cap": 64,
