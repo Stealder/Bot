@@ -1,10 +1,10 @@
 {
     "app_name":  "BypassCapV3",
-    "version":  "3.7.4",
-    "sha256":  "3e43dd221dea18924d43ef287c639dabdeae9c3cc392161287504b278348c795",
-    "size":  40891138,
-    "download_url":  "https://raw.githubusercontent.com/Stealder/Bot/v3.7.4/BypassCapV3.exe",
+    "version":  "3.7.5",
+    "sha256":  "481e2ce8212112e8a5bd5118887469ba5f3a1f3c2b63676ff5525845ab424661",
+    "size":  40824240,
+    "download_url":  "https://raw.githubusercontent.com/Stealder/Bot/v3.7.5/BypassCapV3.exe",
     "fallback_url":  "https://raw.githubusercontent.com/Stealder/Bot/main/BypassCapV3.exe",
-    "changelog":  "v3.7.4: Port V2.5 runtime stability fixes (SharedChromeHost auto-restart/retry, safe IP lease/rotate, VPN 2-stage fallback \u0026 600s cooldown cap, worker exception reset/backoff, raw_username export, updated Vanta/WSRB URLs)",
-    "published_at":  "2026-12-30T11:50:56Z"
+    "changelog":  "v3.7.5: Remove legacy Vanta/WSRB (~3.4k lines cleaned) + add Surfshark WireGuard Multi-Key HTTP Proxy Pool (wireproxy) in Web Admin",
+    "published_at":  "2026-12-30T14:08:50Z"
 }

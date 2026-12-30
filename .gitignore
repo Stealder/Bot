@@ -2,6 +2,9 @@ data/*.db
 data/*.db-*
 data/backups/
 data/staging/
+data/bin/
+data/wg_runtime/
+data/surfshark_clusters.json
 data/version_state.json
 data/_apply_update.bat
 stats_store.json
