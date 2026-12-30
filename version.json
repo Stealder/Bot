@@ -1,10 +1,10 @@
 {
     "app_name":  "BypassCapV3",
-    "version":  "3.7.3",
-    "sha256":  "143557ef5289f7275d205a09da66e39bc2a952edc89b5b96d07a09ce57060464",
-    "size":  40887201,
-    "download_url":  "https://raw.githubusercontent.com/Stealder/Bot/v3.7.3/BypassCapV3.exe",
+    "version":  "3.7.4",
+    "sha256":  "3e43dd221dea18924d43ef287c639dabdeae9c3cc392161287504b278348c795",
+    "size":  40891138,
+    "download_url":  "https://raw.githubusercontent.com/Stealder/Bot/v3.7.4/BypassCapV3.exe",
     "fallback_url":  "https://raw.githubusercontent.com/Stealder/Bot/main/BypassCapV3.exe",
-    "changelog":  "v3.7.3: Add 5-step read-only Test Binance API diagnostic button \u0026 endpoint (/api/billing/binance/test)",
-    "published_at":  "2026-12-29T12:48:46Z"
+    "changelog":  "v3.7.4: Port V2.5 runtime stability fixes (SharedChromeHost auto-restart/retry, safe IP lease/rotate, VPN 2-stage fallback \u0026 600s cooldown cap, worker exception reset/backoff, raw_username export, updated Vanta/WSRB URLs)",
+    "published_at":  "2026-12-30T11:50:56Z"
 }
