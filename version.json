@@ -1,10 +1,10 @@
 {
     "app_name":  "BypassCapV3",
-    "version":  "3.7.6",
-    "sha256":  "795c912b75dea800539cfc1c93384c163e0653c15240fe548d56e1c02dbb867b",
-    "size":  40840848,
-    "download_url":  "https://raw.githubusercontent.com/Stealder/Bot/v3.7.6/BypassCapV3.exe",
+    "version":  "3.7.7",
+    "sha256":  "d771a9463cceeb76cc9ea6a2ab4e136b835af365ddf3865c42f6927496f52962",
+    "size":  40853206,
+    "download_url":  "https://raw.githubusercontent.com/Stealder/Bot/v3.7.7/BypassCapV3.exe",
     "fallback_url":  "https://raw.githubusercontent.com/Stealder/Bot/main/BypassCapV3.exe",
-    "changelog":  "v3.7.6: Lift Premium VPN port cap (up to 178 Surfshark / 250 WG .conf / 200 NordVPN) + redesigned Proxy/VPN Hub (VPN Free Pool, VPN Premium, Custom Proxy, Hybrid)",
-    "published_at":  "2026-12-30T14:38:38Z"
+    "changelog":  "v3.7.7: Per-account completion speed monitor (Avg/Min/Max/P95 + chart + Discord/DB) + All-Ports VPN Premium, top-down cleanliness ranking (T1-\u003eT4), and multi-key / multi-VPN pool merge",
+    "published_at":  "2026-12-30T15:26:07Z"
 }

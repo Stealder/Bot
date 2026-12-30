@@ -6,6 +6,7 @@
     "surfshark_wg_address": "10.14.0.2/16",
     "surfshark_wg_dns": "162.252.172.57",
     "surfshark_wg_port_count": 15,
+    "surfshark_wg_use_all_ports": false,
     "surfshark_wg_base_port": 18100,
     "surfshark_wg_countries": "",
     "surfshark_wg_auto_start": false,
