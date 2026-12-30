@@ -1,10 +1,10 @@
 {
     "app_name":  "BypassCapV3",
-    "version":  "3.7.10",
-    "sha256":  "6cef3645719ccbf2b39f420083398180ddf5e3e612ff319b9735ed9682e78701",
-    "size":  40882182,
-    "download_url":  "https://raw.githubusercontent.com/Stealder/Bot/v3.7.10/BypassCapV3.exe",
+    "version":  "3.7.11",
+    "sha256":  "1ba839e928b81297bf3283c94953f0bbd830eb4c0dd39a5f9bcb4979ef76cb19",
+    "size":  40883141,
+    "download_url":  "https://raw.githubusercontent.com/Stealder/Bot/v3.7.11/BypassCapV3.exe",
     "fallback_url":  "https://raw.githubusercontent.com/Stealder/Bot/main/BypassCapV3.exe",
-    "changelog":  "v3.7.10: On-demand auto-minting for Nettify \u0026 FlashProxy (no fixed session count — mints fresh unique sessions per account automatically)",
-    "published_at":  "2026-12-30T17:31:16Z"
+    "changelog":  "v3.7.11: Add dedicated on-demand LegionProxy section (budget.legionproxy.io:1337) + fix _country-XX_ parsing/rotation in proxy_manager",
+    "published_at":  "2026-12-30T18:28:57Z"
 }
