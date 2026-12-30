@@ -1,10 +1,10 @@
 {
     "app_name":  "BypassCapV3",
-    "version":  "3.7.9",
-    "sha256":  "a0f7ccddb2e3c392b5f661fdf8c535c790fc1ba76f7a53ac83dbee5ea8cdef9c",
-    "size":  40881431,
-    "download_url":  "https://raw.githubusercontent.com/Stealder/Bot/v3.7.9/BypassCapV3.exe",
+    "version":  "3.7.10",
+    "sha256":  "6cef3645719ccbf2b39f420083398180ddf5e3e612ff319b9735ed9682e78701",
+    "size":  40882182,
+    "download_url":  "https://raw.githubusercontent.com/Stealder/Bot/v3.7.10/BypassCapV3.exe",
     "fallback_url":  "https://raw.githubusercontent.com/Stealder/Bot/main/BypassCapV3.exe",
-    "changelog":  "v3.7.9: Separate clean sub-pages per Proxy/VPN provider + simplified Username/Password auto-generator for Nettify and FlashProxy",
-    "published_at":  "2026-12-30T17:22:00Z"
+    "changelog":  "v3.7.10: On-demand auto-minting for Nettify \u0026 FlashProxy (no fixed session count — mints fresh unique sessions per account automatically)",
+    "published_at":  "2026-12-30T17:31:16Z"
 }
